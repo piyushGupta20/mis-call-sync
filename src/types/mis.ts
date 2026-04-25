@@ -39,3 +39,14 @@ export interface GetAllCallRecordsResponse {
   success: boolean;
   data: CallRecord[];
 }
+
+export interface GetCallRecordingRequest {
+  clientApiKey: string;
+  mainUniqueId: string;
+}
+
+export interface GetCallRecordingResponse {
+  success: boolean;
+  mainUniqueId: string;
+  recordingUrl: string;
+}
