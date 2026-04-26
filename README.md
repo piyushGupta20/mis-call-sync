@@ -167,9 +167,25 @@ MIS upstream failures return **502**:
 }
 ```
 
+## Next.js Server Actions
+
+For **Next.js App Router** apps, copy the single-file example:
+
+**[`examples/nextjs-server-actions.ts`](./examples/nextjs-server-actions.ts)**
+
+It includes typed server actions (`getCallRecords`, `getCallRecording`, `checkMisCallSyncHealth`) that call this service. Add to your Next.js `.env.local`:
+
+```env
+MIS_CALL_SYNC_URL=http://localhost:3000
+```
+
+Your MIS API key stays on the **mis-call-sync** server only—not in the Next.js app.
+
 ## Project structure
 
 ```
+examples/
+└── nextjs-server-actions.ts   # Copy into Next.js app/actions/
 src/
 ├── index.ts              # HTTP server entry
 ├── config.ts             # Environment config
